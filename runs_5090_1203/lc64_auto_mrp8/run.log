@@ -1,0 +1,40 @@
+loading checkpoint:   0%|          | 0/29 [00:00<?, ?stage/s]loading checkpoint:  10%|█         | 3/29 [00:00<00:01, 23.51stage/s]loading checkpoint:  21%|██        | 6/29 [00:00<00:01, 18.05stage/s]loading checkpoint:  28%|██▊       | 8/29 [00:00<00:01, 17.22stage/s]loading checkpoint:  34%|███▍      | 10/29 [00:00<00:01, 16.46stage/s]loading checkpoint:  41%|████▏     | 12/29 [00:00<00:01, 16.24stage/s]loading checkpoint:  48%|████▊     | 14/29 [00:00<00:00, 16.15stage/s]loading checkpoint:  55%|█████▌    | 16/29 [00:00<00:00, 15.98stage/s]loading checkpoint:  62%|██████▏   | 18/29 [00:01<00:00, 16.09stage/s]loading checkpoint:  69%|██████▉   | 20/29 [00:01<00:00, 16.04stage/s]loading checkpoint:  76%|███████▌  | 22/29 [00:01<00:00, 16.02stage/s]loading checkpoint:  83%|████████▎ | 24/29 [00:01<00:00, 15.93stage/s]loading checkpoint:  90%|████████▉ | 26/29 [00:01<00:00, 15.90stage/s]loading checkpoint:  97%|█████████▋| 28/29 [00:01<00:00, 15.68stage/s]loading checkpoint: 100%|██████████| 29/29 [00:01<00:00, 16.28stage/s]
+2026-12-03 21:09:46 INFO areno.engine.inference inference.py:1761 - decode CUDA graphs ready: decode=4 verify=0 draft=0 skipped_buckets=0 free_gib=9.76
+2026-12-03 21:09:57 INFO areno.engine.inference inference.py:995 - rollout decode progress: dp=0/1 active=8 cuda_graph=True tokens_per_second=274.1
+2026-12-03 21:10:05 INFO areno.engine.inference inference.py:995 - rollout decode progress: dp=0/1 active=8 cuda_graph=True tokens_per_second=326.7
+2026-12-03 21:10:15 INFO areno.engine.inference inference.py:995 - rollout decode progress: dp=0/1 active=8 cuda_graph=True tokens_per_second=384.3
+2026-12-03 21:10:25 INFO areno.engine.inference inference.py:995 - rollout decode progress: dp=0/1 active=8 cuda_graph=True tokens_per_second=379.3
+2026-12-03 21:10:33 INFO areno.engine.inference inference.py:995 - rollout decode progress: dp=0/1 active=8 cuda_graph=True tokens_per_second=296.4
+2026-12-03 21:10:43 INFO areno.engine.inference inference.py:995 - rollout decode progress: dp=0/1 active=8 cuda_graph=True tokens_per_second=279.6
+2026-12-03 21:10:53 INFO areno.engine.inference inference.py:995 - rollout decode progress: dp=0/1 active=8 cuda_graph=True tokens_per_second=281.0
+2026-12-03 21:11:01 INFO areno.engine.inference inference.py:995 - rollout decode progress: dp=0/1 active=8 cuda_graph=True tokens_per_second=349.2
+2026-12-03 21:11:11 INFO areno.engine.inference inference.py:995 - rollout decode progress: dp=0/1 active=8 cuda_graph=True tokens_per_second=293.1
+2026-12-03 21:11:22 INFO areno.engine.inference inference.py:995 - rollout decode progress: dp=0/1 active=8 cuda_graph=True tokens_per_second=264.3
+2026-12-03 21:11:30 INFO areno.engine.inference inference.py:995 - rollout decode progress: dp=0/1 active=8 cuda_graph=True tokens_per_second=317.9
+2026-12-03 21:11:40 INFO areno.engine.inference inference.py:995 - rollout decode progress: dp=0/1 active=8 cuda_graph=True tokens_per_second=290.7
+2026-12-03 21:11:50 INFO areno.engine.inference inference.py:995 - rollout decode progress: dp=0/1 active=8 cuda_graph=True tokens_per_second=334.0
+2026-12-03 21:12:00 INFO areno.engine.inference inference.py:995 - rollout decode progress: dp=0/1 active=8 cuda_graph=True tokens_per_second=302.2
+2026-12-03 21:12:08 INFO areno.engine.inference inference.py:995 - rollout decode progress: dp=0/1 active=8 cuda_graph=True tokens_per_second=298.1
+2026-12-03 21:12:18 INFO areno.engine.inference inference.py:995 - rollout decode progress: dp=0/1 active=8 cuda_graph=True tokens_per_second=255.8
+2026-12-03 21:12:28 INFO areno.engine.inference inference.py:995 - rollout decode progress: dp=0/1 active=8 cuda_graph=True tokens_per_second=307.0
+2026-12-03 21:12:36 INFO areno.engine.inference inference.py:995 - rollout decode progress: dp=0/1 active=5 cuda_graph=True tokens_per_second=346.6
+2026-12-03 21:12:46 INFO areno.engine.inference inference.py:995 - rollout decode progress: dp=0/1 active=2 cuda_graph=True tokens_per_second=255.0
+{
+  "kv_cache_dtype": "auto",
+  "runtime": {
+    "attn_backend": "native",
+    "kv_cache_dtype": "auto"
+  },
+  "prompts": 64,
+  "samples_per_prompt": 1,
+  "temperature": 0.0,
+  "seed": null,
+  "accuracy": 0.71875,
+  "accuracy_stderr": 0.056201150663820934,
+  "generated_tokens": 59156,
+  "mean_response_tokens": 924.3125,
+  "rollout_seconds": 202.42148743299992,
+  "generated_tokens_per_s": 292.2417019565683,
+  "max_new_tokens": 2048,
+  "max_running_prompts": 8
+}

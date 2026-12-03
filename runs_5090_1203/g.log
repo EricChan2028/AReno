@@ -1,0 +1,51 @@
+2026-12-03 21:09:27 G5 all start at 470e0b5 test(kivi): report GSPO clip shares in the seeded RL harness (parent 03929ea feat(engine): add opt-in KIVI 2/4-bit KV cache for C)
+2026-12-03 21:09:29 Windows commit left 37020 MiB >= 30 GB
+2026-12-03 21:09:29 start lc64_auto_mrp8 (job RAM cap 7168 MiB)
+2026-12-03 21:12:58 end lc64_auto_mrp8 exit=0 seconds=209 peak_vram=16210MiB peak_job_rss=3858MiB peak_wsl_used=4035MiB min_windows_commit_free=19381MiB
+2026-12-03 21:12:58 Windows commit left 34235 MiB >= 30 GB
+2026-12-03 21:12:58 start lc64_kivi4_mrp8 (job RAM cap 7168 MiB)
+2026-12-03 21:15:47 end lc64_kivi4_mrp8 exit=0 seconds=169 peak_vram=9594MiB peak_job_rss=3904MiB peak_wsl_used=4083MiB min_windows_commit_free=26176MiB
+2026-12-03 21:15:47 Windows commit left 32077 MiB >= 30 GB
+2026-12-03 21:15:48 start lc64_kivi4_mrp24 (job RAM cap 7168 MiB)
+2026-12-03 21:18:15 end lc64_kivi4_mrp24 exit=0 seconds=147 peak_vram=16466MiB peak_job_rss=3929MiB peak_wsl_used=4104MiB min_windows_commit_free=16814MiB
+2026-12-03 21:18:16 Windows commit left 32243 MiB >= 30 GB
+2026-12-03 21:18:16 start lc64_kivi2_mrp40 (job RAM cap 7168 MiB)
+2026-12-03 21:20:39 end lc64_kivi2_mrp40 exit=0 seconds=143 peak_vram=16528MiB peak_job_rss=3962MiB peak_wsl_used=4135MiB min_windows_commit_free=16728MiB
+      1 KIVI KV cache: dtype=kivi2 group_size=32 residual_length=128 blocks=1761 slots=41 bytes=10446700544
+      1 KIVI KV cache: dtype=kivi4 group_size=32 residual_length=128 blocks=1057 slots=25 bytes=10156769280
+      1 KIVI KV cache: dtype=kivi4 group_size=32 residual_length=128 blocks=353 slots=9 bytes=3403939840
+2026-12-03 21:20:39 Windows commit left 32197 MiB >= 33 GB
+2026-12-03 21:20:39 start rl20_s1_auto (job RAM cap 10240 MiB)
+2026-12-03 21:49:06 end rl20_s1_auto exit=0 seconds=1707 peak_vram=15502MiB peak_job_rss=8779MiB peak_wsl_used=5531MiB min_windows_commit_free=12684MiB
+2026-12-03 21:49:06 G5 ends: guard stopped rl20_s1_auto (planned handover to g5b.sh after this arm finishes (ant-fd approved new commit gate); not a guard stop)
+2026-12-03 21:49:28 G5b start at 470e0b5 test(kivi): report GSPO clip shares in the seeded RL harness; arms: default
+2026-12-03 21:49:28 rl20_s1_auto finished normally; its handover marker is now HANDOVER (not a guard stop)
+       19    0.6250    1391.2   1.00000   0.00000    0.0000    0.0000    0.0000    0.0000    0.0000    0.8750       0.3      91.1
+     mean    0.7102    1373.7   1.00000   0.00000    0.0000    0.0000    0.0000    0.0000    0.0000    0.6813       0.5      89.2
+mean_seco    0.6609    1407.2   1.00000   0.00000    0.0000    0.0000    0.0000    0.0000    0.0000    0.6750       0.5      92.1
+2026-12-03 21:49:40 Windows commit left 33290 MiB >= 33 GB
+2026-12-03 21:49:40 start rl20_s1_kivi4 (job RAM cap 10240 MiB)
+2026-12-03 22:17:13 end rl20_s1_kivi4 exit=0 seconds=1653 peak_vram=11980MiB peak_job_rss=8793MiB peak_wsl_used=6245MiB min_windows_commit_free=18062MiB
+       19    0.6562    1445.8   1.00053   0.00165    0.0024    0.0305    0.8594    0.0938    0.0938    0.8750       0.2      88.1
+     mean    0.7141    1372.2   0.99781   0.00160    0.0026    0.0317    0.8430    0.0945    0.1445    0.6844       0.3      85.3
+mean_seco    0.6641    1372.2   0.99799   0.00153    0.0025    0.0312    0.8406    0.1031    0.1562    0.6875       0.3      87.1
+2026-12-03 22:17:29 commit gate rl20_s1_kivi2: 30289 MiB < 33 GB; running sync + drop_caches (clean page cache only)
+2026-12-03 22:17:37 commit gate rl20_s1_kivi2: 30269 MiB 10 s after drop_caches
+2026-12-03 22:17:37 starting rl20_s1_kivi2: >= 30 GB after drop_caches (ant-fd fallback)
+2026-12-03 22:17:37 start rl20_s1_kivi2 (job RAM cap 10240 MiB)
+2026-12-03 22:46:37 end rl20_s1_kivi2 exit=0 seconds=1740 peak_vram=11977MiB peak_job_rss=8260MiB peak_wsl_used=5423MiB min_windows_commit_free=15286MiB
+       19    0.6094    1484.4   0.89890   0.01144    0.0739    0.1900    1.0000    0.0000    0.1406    0.7500       0.4      98.7
+     mean    0.6875    1406.2   0.92994   0.01183    0.0757    0.1899    1.0000    0.0000    0.1437    0.6875       0.5      90.2
+mean_seco    0.6312    1413.0   0.93201   0.01220    0.0746    0.1885    1.0000    0.0000    0.1625    0.7063       0.5      92.5
+2026-12-03 22:46:51 Windows commit left 31997 MiB >= 33 GB
+2026-12-03 22:46:51 start rl20_s1_kivi4_eps3em3 (job RAM cap 10240 MiB)
+2026-12-03 23:14:53 end rl20_s1_kivi4_eps3em3 exit=0 seconds=1682 peak_vram=11849MiB peak_job_rss=8394MiB peak_wsl_used=6058MiB min_windows_commit_free=14670MiB
+       19    0.6562    1439.0   0.99779   0.00134    0.0027    0.0310    0.3906    0.0156    0.0625    0.6875       0.4      91.2
+     mean    0.7203    1382.9   0.99757   0.00150    0.0026    0.0317    0.3766    0.0094    0.0703    0.6281       0.5      86.3
+mean_seco    0.6797    1416.8   0.99807   0.00147    0.0024    0.0315    0.3344    0.0109    0.0609    0.6312       0.5      88.5
+        arm       steps      reward       ratio   logp_diff    logp_abs       below       above     no_grad    zero_adv   grad_norm      t_step  reward_2nd
+       bf16          20      0.7102     1.00000      0.0000      0.0000      0.0000      0.0000      0.0000      0.6813         0.5        89.2      0.6609
+      kivi4          20      0.7141     0.99781      0.0026      0.0317      0.8430      0.0945      0.1445      0.6844         0.3        85.3      0.6641
+      kivi2          20      0.6875     0.92994      0.0757      0.1899      1.0000      0.0000      0.1437      0.6875         0.5        90.2      0.6312
+kivi4_eps3e-3          20      0.7203     0.99757      0.0026      0.0317      0.3766      0.0094      0.0703      0.6281         0.5        86.3      0.6797
+2026-12-03 23:14:54 G5b_DONE

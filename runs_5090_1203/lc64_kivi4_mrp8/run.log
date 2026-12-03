@@ -1,0 +1,39 @@
+loading checkpoint:   0%|          | 0/29 [00:00<?, ?stage/s]loading checkpoint:  10%|█         | 3/29 [00:00<00:01, 23.54stage/s]loading checkpoint:  21%|██        | 6/29 [00:00<00:01, 18.43stage/s]loading checkpoint:  28%|██▊       | 8/29 [00:00<00:01, 17.63stage/s]loading checkpoint:  34%|███▍      | 10/29 [00:00<00:01, 17.11stage/s]loading checkpoint:  41%|████▏     | 12/29 [00:00<00:01, 16.98stage/s]loading checkpoint:  48%|████▊     | 14/29 [00:00<00:00, 16.86stage/s]loading checkpoint:  55%|█████▌    | 16/29 [00:00<00:00, 16.75stage/s]loading checkpoint:  62%|██████▏   | 18/29 [00:01<00:00, 16.44stage/s]loading checkpoint:  69%|██████▉   | 20/29 [00:01<00:00, 16.02stage/s]loading checkpoint:  76%|███████▌  | 22/29 [00:01<00:00, 15.97stage/s]loading checkpoint:  83%|████████▎ | 24/29 [00:01<00:00, 15.78stage/s]loading checkpoint:  90%|████████▉ | 26/29 [00:01<00:00, 15.83stage/s]loading checkpoint:  97%|█████████▋| 28/29 [00:01<00:00, 15.67stage/s]loading checkpoint: 100%|██████████| 29/29 [00:01<00:00, 16.51stage/s]
+2026-12-03 21:13:12 INFO areno.engine.inference inference.py:293 - KIVI KV cache: dtype=kivi4 group_size=32 residual_length=128 blocks=353 slots=9 bytes=3403939840
+2026-12-03 21:13:14 INFO areno.engine.inference inference.py:1761 - decode CUDA graphs ready: decode=4 verify=0 draft=0 skipped_buckets=0 free_gib=16.19
+2026-12-03 21:13:25 INFO areno.engine.inference inference.py:995 - rollout decode progress: dp=0/1 active=8 cuda_graph=True tokens_per_second=327.3
+2026-12-03 21:13:33 INFO areno.engine.inference inference.py:995 - rollout decode progress: dp=0/1 active=8 cuda_graph=True tokens_per_second=425.5
+2026-12-03 21:13:43 INFO areno.engine.inference inference.py:995 - rollout decode progress: dp=0/1 active=8 cuda_graph=True tokens_per_second=406.7
+2026-12-03 21:13:53 INFO areno.engine.inference inference.py:995 - rollout decode progress: dp=0/1 active=8 cuda_graph=True tokens_per_second=427.2
+2026-12-03 21:14:03 INFO areno.engine.inference inference.py:995 - rollout decode progress: dp=0/1 active=8 cuda_graph=True tokens_per_second=387.1
+2026-12-03 21:14:11 INFO areno.engine.inference inference.py:995 - rollout decode progress: dp=0/1 active=8 cuda_graph=True tokens_per_second=388.7
+2026-12-03 21:14:21 INFO areno.engine.inference inference.py:995 - rollout decode progress: dp=0/1 active=8 cuda_graph=True tokens_per_second=393.0
+2026-12-03 21:14:31 INFO areno.engine.inference inference.py:995 - rollout decode progress: dp=0/1 active=8 cuda_graph=True tokens_per_second=317.4
+2026-12-03 21:14:40 INFO areno.engine.inference inference.py:995 - rollout decode progress: dp=0/1 active=8 cuda_graph=True tokens_per_second=362.0
+2026-12-03 21:14:50 INFO areno.engine.inference inference.py:995 - rollout decode progress: dp=0/1 active=8 cuda_graph=True tokens_per_second=382.9
+2026-12-03 21:15:00 INFO areno.engine.inference inference.py:995 - rollout decode progress: dp=0/1 active=8 cuda_graph=True tokens_per_second=371.7
+2026-12-03 21:15:08 INFO areno.engine.inference inference.py:995 - rollout decode progress: dp=0/1 active=8 cuda_graph=True tokens_per_second=346.8
+2026-12-03 21:15:18 INFO areno.engine.inference inference.py:995 - rollout decode progress: dp=0/1 active=8 cuda_graph=True tokens_per_second=348.6
+2026-12-03 21:15:28 INFO areno.engine.inference inference.py:995 - rollout decode progress: dp=0/1 active=7 cuda_graph=True tokens_per_second=412.0
+2026-12-03 21:15:38 INFO areno.engine.inference inference.py:995 - rollout decode progress: dp=0/1 active=2 cuda_graph=True tokens_per_second=343.2
+{
+  "kv_cache_dtype": "kivi4",
+  "runtime": {
+    "attn_backend": "native",
+    "kv_cache_dtype": "kivi4",
+    "kivi_group_size": 32,
+    "kivi_residual_length": 128
+  },
+  "prompts": 64,
+  "samples_per_prompt": 1,
+  "temperature": 0.0,
+  "seed": null,
+  "accuracy": 0.71875,
+  "accuracy_stderr": 0.056201150663820934,
+  "generated_tokens": 57622,
+  "mean_response_tokens": 900.34375,
+  "rollout_seconds": 163.51553254300006,
+  "generated_tokens_per_s": 352.39465697148376,
+  "max_new_tokens": 2048,
+  "max_running_prompts": 8
+}
